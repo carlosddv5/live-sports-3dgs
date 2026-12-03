@@ -1,0 +1,6 @@
+method,level,runs,psnr_mean,psnr_std,ssim_mean,lpips_mean
+plain_gs,12%,3,21.153,0.037,0.688,0.591
+plain_gs,35%,3,20.373,0.184,0.675,0.610
+plain_gs,100%,3,16.693,0.123,0.591,0.730
+depth_prior,12%,3,21.373,0.041,0.690,0.589
+depth_prior,35%,3,20.240,1.018,0.651,0.635

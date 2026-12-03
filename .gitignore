@@ -1,0 +1,42 @@
+# Datasets and pretrained weights (see README for download instructions)
+/data/
+/models/
+
+# Local backups and archived scripts
+/_backup_pre_cleanup/
+/_archive/
+
+# Thesis annex images and archives
+/anexo5_imagenes/
+*.zip
+
+# Training outputs, point clouds and checkpoints
+output/
+outputs/
+*.ply
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+
+# Logs
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments and editor settings
+.env
+.venv/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
