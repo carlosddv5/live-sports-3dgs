@@ -2,10 +2,16 @@
 
 This project renders a sports scene from camera positions that the real cameras do not cover, under a fixed compute budget of 1200 s per update on a laptop GPU. The scene is split into a static venue, reconstructed once before the match, and the players, reconstructed during the live stage and merged into the venue.
 
-**Status: work in progress.** The venue reconstruction works well. The player reconstruction does not yet (see [Current status](#current-status-basketball)). The project started as my master's thesis (Universidad Nebrija, 2026) and I keep developing it.
+**Highlights**
+
+- The venue model, built once before the match, renders the court and stands sharply from held-out cameras, while plain 3DGS with the same live budget comes out blurred.
+- Measuring PSNR only inside the player masks showed that the full-image score (29.4 dB) was hiding the players. They cover 0.2% of the pixels and come out worse than with plain 3DGS (14.4 vs 20.1 dB).
+- Depth Anything 3 was tested as a depth prior and dropped, because it gave no consistent gain within the budget.
+
+**Status:** I am now improving the player reconstruction, which still shows halos (see [Known issue](#known-issue-halos-around-the-players)). The project started as my master's thesis (Universidad Nebrija, 2026).
 
 ![Held-out test camera 0005, 100% of the cameras, 1200 s budget](docs/images/comparison_view_0005.jpg)
-*Held-out test camera, 1200 s budget. Plain 3DGS blurs the court. The venue model is sharp, but the players show bright halos.*
+*Held-out test camera, 1200 s budget. Sharp venue, players with halos still to fix.*
 
 ## How it works
 
